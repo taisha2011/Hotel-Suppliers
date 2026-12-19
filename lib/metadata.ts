@@ -10,7 +10,7 @@ export function localizedMetadata(locale:AppLocale,path:string,title:string,desc
     title,
     description,
     alternates:{canonical:url(locale),languages:{'en-US':url('en'),'es-419':url('es'),'pt-BR':url('pt'),'x-default':url('en')}},
-    openGraph:{type:'website',siteName:'Hotel Linen | WJ Stay',title,description,url:url(locale),locale:locale==='en'?'en_US':locale==='es'?'es_419':'pt_BR'},
+    openGraph:{type:'website',siteName:'WJ Stay Group',title,description,url:url(locale),locale:locale==='en'?'en_US':locale==='es'?'es_419':'pt_BR'},
     twitter:{card:'summary',title,description}
   };
 }

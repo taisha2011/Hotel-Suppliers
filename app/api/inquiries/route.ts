@@ -113,6 +113,8 @@ export async function POST(request: Request) {
       targetUnitCost: getText(form, 'targetUnitCost', 120),
       projectNotes: getText(form, 'notes'),
       source: getText(form, 'source', 20),
+      cabinModels: getText(form, 'cabinModels', 120),
+      projectType: getText(form, 'projectType', 160),
     };
 
     if (
@@ -192,6 +194,12 @@ export async function POST(request: Request) {
       ['Supplier SKU / reference', fields.supplierReference],
       ['Current / target unit cost', fields.targetUnitCost],
       ['Project notes', fields.projectNotes],
+      ...(fields.source === 'cabins'
+        ? [
+            ['Cabin model(s)', fields.cabinModels],
+            ['Project setting', fields.projectType],
+          ]
+        : []),
     ];
     const opportunityUrl = saved?.opportunity_id
       ? `${process.env.CRM_BASE_URL ?? 'https://crm.wjstay.com'}/opportunities/${saved.opportunity_id}`

@@ -1,7 +1,7 @@
 export const site={
-  name:'Hotel Linen',
+  name:'WJ Stay Group',
   company:'Hangzhou Xihe Taijing Commercial Management Co., Ltd.',
-  companyChinese:'杭州羲和太景商业管理有限公司',
+  companyChinese:'杭州(浙江)羲和太景商业管理有限公司',
   established:'2019',
   contact:'Paul Chen',
   role:'Hospitality Sourcing',

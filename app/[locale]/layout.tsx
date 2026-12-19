@@ -15,7 +15,7 @@ export async function generateMetadata({params}:{params:Promise<{locale:string}>
   const {locale}=await params;
   if(!hasLocale(routing.locales,locale)) notFound();
   const t=await getTranslations({locale,namespace:'Meta'});
-  return {metadataBase:new URL('https://www.wjstay.com'),applicationName:'Hotel Linen | WJ Stay',icons:{icon:'/favicon.svg'},...localizedMetadata(locale as AppLocale,'/',t('homeTitle'),t('homeDescription'))};
+  return {metadataBase:new URL('https://www.wjstay.com'),applicationName:'WJ Stay Group',icons:{icon:'/favicon.svg'},...localizedMetadata(locale as AppLocale,'/',t('homeTitle'),t('homeDescription'))};
 }
 
 export default async function LocaleLayout({children,params}:{children:React.ReactNode;params:Promise<{locale:string}>}){
