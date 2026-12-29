@@ -75,7 +75,9 @@ export async function GET(request: Request) {
     const {since, until, start} = previousUtcWeek();
     const common = new URLSearchParams({projectId, since, until});
     const teamId = process.env.VERCEL_ANALYTICS_TEAM_ID;
+    const teamSlug = process.env.VERCEL_ANALYTICS_TEAM_SLUG;
     if (teamId) common.set('teamId', teamId);
+    else if (teamSlug) common.set('slug', teamSlug);
 
     const dailyParams = new URLSearchParams(common);
     dailyParams.set('by', 'day');
